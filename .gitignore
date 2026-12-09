@@ -1,0 +1,19 @@
+# PyCharm configuration
+.idea/
+*.iml
+
+# Python
+__pycache__/
+.venv/
+venv/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets
+*.csv
+*.csv.gz
+
+# macOS
+.DS_Store
